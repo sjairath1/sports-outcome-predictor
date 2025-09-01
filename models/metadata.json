@@ -1,0 +1,20 @@
+{
+  "feature_names": [
+    "elo_diff",
+    "form5_diff",
+    "rest_diff",
+    "home_adv",
+    "odds_implied_diff"
+  ],
+  "timestamp": "2025-09-01T12:29:26.737970",
+  "cv_scores": {
+    "auc_mean": 0.6849053030303031,
+    "auc_std": 0.16518605886257098,
+    "brier_mean": 0.23269207084653482,
+    "brier_std": 0.04313835147253667
+  },
+  "model_type": "LogisticRegression",
+  "model_params": {
+    "C": 1.0
+  }
+}
